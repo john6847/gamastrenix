@@ -1,0 +1,105 @@
+{
+    "Navigation": {
+        "philosophy": "01 Philosophie",
+        "partners": "02 Partenaires",
+        "services": "03 Services",
+        "contact": "Contact",
+        "letsBuild": "Bâtissons"
+    },
+    "Hero": {
+        "titleLine1": "Ingénierie",
+        "titleLine2": "d'Excellence",
+        "titleLine3": "à l'Échelle.",
+        "subtitle": "Conseil TI sophistiqué pour environnements numériques critiques. Précision technique dans chaque ligne de code.",
+        "cta": "Engager la conversation"
+    },
+    "Philosophy": {
+        "number": "01",
+        "title": "Philosophie",
+        "mainTitle": "L'Intégrité Architecturale Avant Tout.",
+        "description": "Nous n'écrivons pas juste du code; nous concevons des systèmes. Notre approche traite l'architecture logicielle avec la même rigueur que le génie civil, assurant des fondations solides pour des décennies, pas juste des sprints.",
+        "card1Title": "Cyber-Résilience",
+        "card1Desc": "La sécurité intégrée au cœur du système, et non ajoutée après coup.",
+        "card2Title": "Suivi de Performance",
+        "card2Desc": "Boucles d'optimisation en temps réel qui évoluent avec votre base d'utilisateurs."
+    },
+    "Partners": {
+        "number": "02",
+        "title": "Partenaires",
+        "trustedBy": "Reconnu par les leaders de l'industrie en finance et régulation.",
+        "card1Title": "Modernisation d'Infrastructure",
+        "card1Desc": "Mise à l'échelle d'infrastructures bancaires critiques pour supporter 1M+ transactions simultanées sans interruption.",
+        "card1Tag": "Excellence Fintech",
+        "card2Title": "Moyeu de Conformité Réglementaire",
+        "card2Desc": "Conception d'un cadre de sécurité multi-couches pour le traitement et le stockage de données réglementaires sensibles.",
+        "card2Tag": "Architecture de Sécurité",
+        "card3Title": "Stratégie Cloud-Native",
+        "card3Desc": "Transformation de systèmes monolithiques hérités en microservices hautement résilients pour des logisticiens mondiaux.",
+        "card3Tag": "Transformation Cloud"
+    },
+    "Services": {
+        "number": "03",
+        "title": "Services Clés",
+        "card1Title": "Conseil Stratégique",
+        "card1Desc": "Définition de feuilles de route techniques alignées avec l'échelle de l'entreprise et la viabilité à long terme.",
+        "card1Items": [
+            "Due Diligence Technique",
+            "Évaluation d'Échelle",
+            "Migration Héritée"
+        ],
+        "card2Title": "Ingénierie de Systèmes",
+        "card2Desc": "Construction de logiciels critiques utilisant la programmation fonctionnelle et des modèles distribués.",
+        "card2Items": [
+            "Microservices",
+            "Event Sourcing",
+            "Haute Disponibilité"
+        ],
+        "card3Title": "Sécurité Avancée",
+        "card3Desc": "Protection des actifs de haute valeur grâce à des architectures Zero-Trust et des tests rigoureux.",
+        "card3Items": [
+            "Tests d'Intrusion",
+            "Configuration Zero-Trust",
+            "Opérations de Conformité"
+        ]
+    },
+    "CTA": {
+        "titlePrefix": "Bâtissons",
+        "titleHighlight": "la Précision",
+        "button": "Démarrer Votre Projet"
+    },
+    "Footer": {
+        "description": "Conseil TI haut de gamme pour l'entreprise moderne. Nous nous spécialisons dans l'excellence technique pour des environnements complexes et critiques.",
+        "navigationTitle": "Navigation",
+        "locationsTitle": "Bureaux",
+        "hq": "Siège Social:",
+        "hqCity": "Montréal, QC, Canada",
+        "lab": "Lab d'Innovation:",
+        "labCity": "New York, NY, USA",
+        "copyright": "© 2024 Technologies Gamastrenix Inc. Tous droits réservés.",
+        "privacy": "Politique de Confidentialité",
+        "terms": "Conditions d'Utilisation"
+    },
+    "ContactPage": {
+        "metaTitle": "Contactez Gamastrenix : Dialogue Stratégique",
+        "navButton": "Contactez-nous",
+        "heroTitlePrefix": "Transformons votre",
+        "heroTitleHighlight": "infrastructure.",
+        "email": "Courriel",
+        "phone": "Téléphone",
+        "linkedin": "LinkedIn",
+        "status": "Statut",
+        "remoteHub": "Hub d'Ingénierie Remote-First",
+        "excellenceTitle": "Excellence en Ingénierie",
+        "excellenceDesc": "Nos protocoles assurent des migrations sans interruption et une architecture à haute concurrence. Contactez-nous pour initier un audit de faisabilité technique.",
+        "formTitle": "Demande Générale",
+        "formName": "Nom",
+        "formCompany": "Entreprise",
+        "formSubject": "Sujet",
+        "formMessage": "Message",
+        "formButton": "Initier le Dialogue",
+        "founderTitle": "Ligne Directe vers l'Expertise",
+        "founderDesc": "Planifiez votre transformation numérique directement avec Elias Thorne, Architecte d'Infrastructure Principal chez Gamastrenix.",
+        "scheduleTitle": "Planifier",
+        "scheduleDesc": "Réserver un appel stratégique de 15 min"
+    }
+}

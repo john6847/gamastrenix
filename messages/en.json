@@ -1,0 +1,105 @@
+{
+    "Navigation": {
+        "philosophy": "01 Philosophy",
+        "partners": "02 Partners",
+        "services": "03 Services",
+        "contact": "Contact",
+        "letsBuild": "Let's Build"
+    },
+    "Hero": {
+        "titleLine1": "Engineering",
+        "titleLine2": "Excellence",
+        "titleLine3": "at Scale.",
+        "subtitle": "Sophisticated IT consulting for high-stakes digital environments. Engineered precision in every line of code.",
+        "cta": "Start the Conversation"
+    },
+    "Philosophy": {
+        "number": "01",
+        "title": "Philosophy",
+        "mainTitle": "Architectural Integrity Above All.",
+        "description": "We don't just write code; we engineer systems. Our approach treats software architecture with the same rigor as civil engineering, ensuring that foundations are built to last decades, not just sprints.",
+        "card1Title": "Cyber-Resilience",
+        "card1Desc": "Security integrated at the core, not bolted on as an afterthought.",
+        "card2Title": "Performance Tracking",
+        "card2Desc": "Real-time optimization loops that grow alongside your user base."
+    },
+    "Partners": {
+        "number": "02",
+        "title": "Partners",
+        "trustedBy": "Trusted by industry leaders in finance and regulation.",
+        "card1Title": "Infrastructure Modernization",
+        "card1Desc": "Scaled critical banking infrastructure to support 1M+ concurrent transactions with zero downtime during peak loads.",
+        "card1Tag": "Fintech Excellence",
+        "card2Title": "Regulatory Compliance Hub",
+        "card2Desc": "Engineered a multi-layered security framework for sensitive regulatory data processing and storage systems.",
+        "card2Tag": "Security Architecture",
+        "card3Title": "Cloud-Native Strategy",
+        "card3Desc": "Transformed legacy monolithic systems into highly resilient microservices for global logistics providers.",
+        "card3Tag": "Cloud Transformation"
+    },
+    "Services": {
+        "number": "03",
+        "title": "Core Services",
+        "card1Title": "Strategic Consulting",
+        "card1Desc": "Defining technical roadmaps that align with business scale and long-term viability.",
+        "card1Items": [
+            "Tech Due Diligence",
+            "Scale Assessment",
+            "Legacy Migration"
+        ],
+        "card2Title": "Systems Engineering",
+        "card2Desc": "Building mission-critical software using functional programming and distributed patterns.",
+        "card2Items": [
+            "Microservices",
+            "Event Sourcing",
+            "High-Availability"
+        ],
+        "card3Title": "Advanced Security",
+        "card3Desc": "Protecting high-value assets through zero-trust architectures and rigorous testing.",
+        "card3Items": [
+            "Penetration Testing",
+            "Zero-Trust Setup",
+            "Compliance Ops"
+        ]
+    },
+    "CTA": {
+        "titlePrefix": "Let's Build",
+        "titleHighlight": "Precision",
+        "button": "Start Your Project"
+    },
+    "Footer": {
+        "description": "High-end IT consulting for the modern enterprise. We specialize in engineering excellence for complex, high-stakes environments.",
+        "navigationTitle": "Navigation",
+        "locationsTitle": "Locations",
+        "hq": "Headquarters:",
+        "hqCity": "Montreal, QC, Canada",
+        "lab": "Innovation Lab:",
+        "labCity": "New York, NY, USA",
+        "copyright": "© 2024 Technologies Gamastrenix Inc. All Rights Reserved.",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service"
+    },
+    "ContactPage": {
+        "metaTitle": "Contact Gamastrenix: Strategic Dialogue",
+        "navButton": "Contact Us",
+        "heroTitlePrefix": "Let's transform your",
+        "heroTitleHighlight": "infrastructure.",
+        "email": "Email",
+        "phone": "Phone",
+        "linkedin": "LinkedIn",
+        "status": "Status",
+        "remoteHub": "Remote-First Engineering Hub",
+        "excellenceTitle": "Engineering Excellence",
+        "excellenceDesc": "Our protocols ensure zero-downtime migrations and high-concurrency architecture. Contact us to initiate a technical feasibility audit.",
+        "formTitle": "General Inquiry",
+        "formName": "Name",
+        "formCompany": "Company",
+        "formSubject": "Subject",
+        "formMessage": "Message",
+        "formButton": "Initiate Dialogue",
+        "founderTitle": "Direct Line to Expertise",
+        "founderDesc": "Strategize your digital transformation directly with Elias Thorne, Lead Infrastructure Architect at Gamastrenix.",
+        "scheduleTitle": "Schedule",
+        "scheduleDesc": "Book a 15-min Strategic Call"
+    }
+}
